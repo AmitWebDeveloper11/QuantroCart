@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #2D5A3D; /* Deep forest trust, premium sustainability anchor */
+  --color-primary-50: #F0F5F2; /* Lightest forest tint */
+  --color-primary-100: #D9E5DC; /* Light forest */
+  --color-primary-200: #B3CCB9; /* Medium-light forest */
+  --color-primary-300: #8DB396; /* Medium forest */
+  --color-primary-400: #679A73; /* Medium-dark forest */
+  --color-primary-500: #2D5A3D; /* Base primary */
+  --color-primary-600: #245140; /* Dark forest */
+  --color-primary-700: #1B3D30; /* Darker forest */
+  --color-primary-800: #122920; /* Very dark forest */
+  --color-primary-900: #091510; /* Darkest forest */
+
+  /* Secondary Colors */
+  --color-secondary: #8FAE8B; /* Sage wisdom, gentle guidance */
+  --color-secondary-50: #F6F9F6; /* Lightest sage */
+  --color-secondary-100: #E8F0E7; /* Light sage */
+  --color-secondary-200: #D1E1CF; /* Medium-light sage */
+  --color-secondary-300: #BAD2B7; /* Medium sage */
+  --color-secondary-400: #A3C39F; /* Medium-dark sage */
+  --color-secondary-500: #8FAE8B; /* Base secondary */
+  --color-secondary-600: #729B6F; /* Dark sage */
+  --color-secondary-700: #558853; /* Darker sage */
+  --color-secondary-800: #387537; /* Very dark sage */
+  --color-secondary-900: #1B621B; /* Darkest sage */
+
+  /* Accent Colors */
+  --color-accent: #D4A574; /* Warm craft, highlighting quality */
+  --color-accent-50: #FBF8F4; /* Lightest craft */
+  --color-accent-100: #F5EEDF; /* Light craft */
+  --color-accent-200: #EBDDBF; /* Medium-light craft */
+  --color-accent-300: #E1CC9F; /* Medium craft */
+  --color-accent-400: #D7BB7F; /* Medium-dark craft */
+  --color-accent-500: #D4A574; /* Base accent */
+  --color-accent-600: #C6945D; /* Dark craft */
+  --color-accent-700: #B88346; /* Darker craft */
+  --color-accent-800: #AA722F; /* Very dark craft */
+  --color-accent-900: #9C6118; /* Darkest craft */
+
+  /* Background Colors */
+  --color-background: #FEFCF8; /* Organic cotton, clean canvas */
+  --color-surface: #F7F4F0; /* Natural linen, subtle depth */
+
+  /* Text Colors */
+  --color-text-primary: #2C3E2F; /* Rich earth, extended reading comfort */
+  --color-text-secondary: #6B7B6E; /* Soft stone, hierarchy without harshness */
+
+  /* Status Colors */
+  --color-success: #4A7C59; /* Growth green, positive reinforcement */
+  --color-success-50: #F2F7F4; /* Lightest success */
+  --color-success-100: #E0EDE3; /* Light success */
+  --color-success-200: #C1DBC7; /* Medium-light success */
+  --color-success-300: #A2C9AB; /* Medium success */
+  --color-success-400: #83B78F; /* Medium-dark success */
+  --color-success-500: #4A7C59; /* Base success */
+  --color-success-600: #3E6A4A; /* Dark success */
+  --color-success-700: #32583B; /* Darker success */
+  --color-success-800: #26462C; /* Very dark success */
+  --color-success-900: #1A341D; /* Darkest success */
+
+  --color-warning: #B8860B; /* Honey amber, gentle urgency */
+  --color-warning-50: #FDF9F0; /* Lightest warning */
+  --color-warning-100: #FAF0D9; /* Light warning */
+  --color-warning-200: #F5E1B3; /* Medium-light warning */
+  --color-warning-300: #F0D28D; /* Medium warning */
+  --color-warning-400: #EBC367; /* Medium-dark warning */
+  --color-warning-500: #B8860B; /* Base warning */
+  --color-warning-600: #9A7109; /* Dark warning */
+  --color-warning-700: #7C5C07; /* Darker warning */
+  --color-warning-800: #5E4705; /* Very dark warning */
+  --color-warning-900: #403203; /* Darkest warning */
+
+  --color-error: #A0522D; /* Clay concern, helpful guidance */
+  --color-error-50: #F8F3F0; /* Lightest error */
+  --color-error-100: #F0E2D9; /* Light error */
+  --color-error-200: #E1C5B3; /* Medium-light error */
+  --color-error-300: #D2A88D; /* Medium error */
+  --color-error-400: #C38B67; /* Medium-dark error */
+  --color-error-500: #A0522D; /* Base error */
+  --color-error-600: #864526; /* Dark error */
+  --color-error-700: #6C381F; /* Darker error */
+  --color-error-800: #522B18; /* Very dark error */
+  --color-error-900: #381E11; /* Darkest error */
+}
+
+@layer base {
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-accent {
+    font-family: 'Crimson Text', serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white font-inter font-semibold px-6 py-3 rounded-lg transition-all duration-300 ease-out hover:bg-primary-600 focus:outline-none focus:ring-2 focus:ring-primary-300;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-primary font-inter font-semibold px-6 py-3 rounded-lg transition-all duration-300 ease-out hover:bg-secondary-600 hover:text-white focus:outline-none focus:ring-2 focus:ring-secondary-300;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-primary font-inter font-semibold px-6 py-3 rounded-lg transition-all duration-300 ease-out hover:bg-accent-600 focus:outline-none focus:ring-2 focus:ring-accent-300;
+  }
+
+  .card {
+    @apply bg-surface rounded-lg shadow-soft p-6 transition-all duration-300 ease-out hover:shadow-natural;
+  }
+
+  .shadow-soft {
+    box-shadow: 0 2px 10px rgba(45, 90, 61, 0.06);
+  }
+
+  .shadow-natural {
+    box-shadow: 0 4px 20px rgba(45, 90, 61, 0.08);
+  }
+
+  .border-sage {
+    border-color: var(--color-secondary);
+  }
+
+  .text-gradient-primary {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  .transition-natural {
+    transition: all 300ms ease-out;
+  }
+
+  .bg-organic {
+    background-color: var(--color-background);
+  }
+
+  .bg-linen {
+    background-color: var(--color-surface);
+  }
+}

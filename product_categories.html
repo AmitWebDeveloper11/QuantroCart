@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sustainable Home Goods Categories | QuantroCart - Shop by Room & Material</title>
+    <link rel="icon" type="image/x-icon" href="image/favicon.png">
+    <meta name="description" content="Browse our curated categories of sustainable home goods. Filter by material, sustainability score, and style. Discover eco-friendly furniture, decor, and essentials for every room." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2FQuantroCart2103back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+<style>
+    /* Ensure mobile menu is hidden by default */
+#mobile-menu.hidden {
+    display: none;
+}
+
+/* Show mobile menu when active */
+#mobile-menu.active {
+    display: block;
+}
+
+/* Smooth transition for mobile menu */
+#mobile-menu {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Styling for mobile menu links */
+#mobile-menu a {
+    display: block;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Ensure desktop nav is hidden on mobile */
+@media (max-width: 767px) {
+    .md\:block {
+        display: none;
+    }
+}
+
+/* Ensure mobile menu is hidden on desktop */
+@media (min-width: 768px) {
+    #mobile-menu {
+        display: none !important;
+    }
+}
+</style>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Header Navigation -->
+ <header class="bg-surface shadow-soft sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+            <!-- Logo -->
+            <div class="flex-shrink-0">
+                <a href="homepage.html" class="flex items-center space-x-2">
+                    <svg class="w-8 h-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                        <path d="M16 2L4 8v16c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2V8L16 2zm0 3.2L24 9v13H8V9l8-3.8z"/>
+                        <circle cx="16" cy="16" r="3" fill="currentColor"/>
+                    </svg>
+                    <span class="font-inter font-bold text-xl text-primary">QuantroCart</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:block">
+                <div class="ml-10 flex items-baseline space-x-8">
+                    <a href="homepage.html" class="text-primary font-medium border-b-2 border-primary pb-1">Home</a>
+                    <a href="product_categories.html" class="text-text-secondary hover:text-primary transition-natural">Categories</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary transition-natural">About</a>
+                </div>
+            </div>
+
+            <!-- Right Side Actions -->
+            <div class="flex items-center space-x-4">
+                <!-- Search Icon -->
+                <button class="text-text-secondary hover:text-primary transition-natural">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </button>
+                
+                <!-- Account Icon -->
+                <a href="https://www.amitpandey.site/" style="text-decoration: none;">
+                    <button class="text-text-secondary hover:text-primary transition-natural">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                        </svg>
+                    </button>
+                </a>
+                
+                <!-- Cart Icon -->
+                <a href="shopping_cart.html" class="text-text-secondary hover:text-primary transition-natural relative">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m6-5v6a2 2 0 01-2 2H9a2 2 0 01-2-2v-6m8 0V9a2 2 0 00-2-2H9a2 2 0 00-2 2v4.01"/>
+                    </svg>
+                    <span class="absolute -top-2 -right-2 bg-accent text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-text-secondary hover:text-primary">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by Default) -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage.html" class="block px-3 py-2 text-primary font-medium bg-primary-50 rounded-lg">Home</a>
+                <a href="product_categories.html" class="block px-3 py-2 text-text-secondary hover:text-primary hover:bg-primary-50 rounded-lg transition-natural">Categories</a>
+                <a href="about.html" class="block px-3 py-2 text-text-secondary hover:text-primary hover:bg-primary-50 rounded-lg transition-natural">About</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <!-- Breadcrumb Navigation -->
+    <section class="bg-surface py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex items-center space-x-2 text-sm">
+                <a href="homepage.html" class="text-text-secondary hover:text-primary transition-natural">Home</a>
+                <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                </svg>
+                <span class="text-primary font-medium">Categories</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Page Header -->
+    <section class="py-12 bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <h1 class="font-inter font-bold text-4xl lg:text-5xl text-primary mb-4">
+                    Sustainable Home Categories
+                </h1>
+                <p class="text-lg text-text-secondary mb-8">
+                    Discover our curated collections of eco-friendly home goods, organized by room and material. Each category features products selected for their environmental impact and timeless design.
+                </p>
+                
+                <!-- Quick Stats -->
+                <div class="flex justify-center items-center space-x-8 text-sm">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-text-secondary">500+ Sustainable Products</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-text-secondary">98% Eco-Certified Materials</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters & Search Section -->
+    <section class="py-8 bg-background border-b border-secondary-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Search Bar -->
+            <div class="mb-6">
+                <div class="relative max-w-md">
+                    <input type="text" placeholder="Search sustainable products..." class="w-full pl-10 pr-4 py-3 border border-secondary-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-300 focus:border-transparent" />
+                    <svg class="absolute left-3 top-3.5 w-5 h-5 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                <!-- Left Side Filters -->
+                <div class="flex flex-wrap items-center gap-4">
+                    <!-- Material Filter -->
+                    <div class="relative">
+                        <select class="appearance-none bg-surface border border-secondary-200 rounded-lg px-4 py-2 pr-8 focus:outline-none focus:ring-2 focus:ring-primary-300">
+                            <option>All Materials</option>
+                            <option>Reclaimed Wood</option>
+                            <option>Bamboo</option>
+                            <option>Organic Cotton</option>
+                            <option>Cork</option>
+                            <option>Recycled Metal</option>
+                            <option>Natural Stone</option>
+                        </select>
+                        <svg class="absolute right-2 top-3 w-4 h-4 text-text-secondary pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </div>
+
+                    <!-- Sustainability Score Filter -->
+                    <div class="relative">
+                        <select class="appearance-none bg-surface border border-secondary-200 rounded-lg px-4 py-2 pr-8 focus:outline-none focus:ring-2 focus:ring-primary-300">
+                            <option>All Scores</option>
+                            <option>Excellent (90-100)</option>
+                            <option>Very Good (80-89)</option>
+                            <option>Good (70-79)</option>
+                            <option>Fair (60-69)</option>
+                        </select>
+                        <svg class="absolute right-2 top-3 w-4 h-4 text-text-secondary pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </div>
+
+                    <!-- Price Range Filter -->
+                    <div class="relative">
+                        <select class="appearance-none bg-surface border border-secondary-200 rounded-lg px-4 py-2 pr-8 focus:outline-none focus:ring-2 focus:ring-primary-300">
+                            <option>All Prices</option>
+                            <option>Under $100</option>
+                            <option>$100 - $300</option>
+                            <option>$300 - $500</option>
+                            <option>$500 - $1000</option>
+                            <option>Over $1000</option>
+                        </select>
+                        <svg class="absolute right-2 top-3 w-4 h-4 text-text-secondary pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </div>
+
+                    <!-- Style Filter -->
+                    <div class="relative">
+                        <select class="appearance-none bg-surface border border-secondary-200 rounded-lg px-4 py-2 pr-8 focus:outline-none focus:ring-2 focus:ring-primary-300">
+                            <option>All Styles</option>
+                            <option>Modern</option>
+                            <option>Rustic</option>
+                            <option>Minimalist</option>
+                            <option>Industrial</option>
+                            <option>Scandinavian</option>
+                            <option>Bohemian</option>
+                        </select>
+                        <svg class="absolute right-2 top-3 w-4 h-4 text-text-secondary pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </div>
+
+                    <!-- Reset Filters -->
+                    <button class="text-accent hover:text-accent-600 font-medium transition-natural flex items-center space-x-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                        <span>Reset</span>
+                    </button>
+                </div>
+
+                <!-- Right Side Controls -->
+                <div class="flex items-center gap-4">
+                    <!-- View Toggle -->
+                    <div class="flex items-center bg-surface rounded-lg p-1">
+                        <button class="p-2 rounded text-primary bg-white shadow-soft">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                            </svg>
+                        </button>
+                        <button class="p-2 rounded text-text-secondary hover:text-primary transition-natural">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Sort By -->
+                    <div class="relative">
+                        <select class="appearance-none bg-surface border border-secondary-200 rounded-lg px-4 py-2 pr-8 focus:outline-none focus:ring-2 focus:ring-primary-300">
+                            <option>Sort by Popularity</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Sustainability Score</option>
+                            <option>Newest First</option>
+                            <option>Customer Rating</option>
+                        </select>
+                        <svg class="absolute right-2 top-3 w-4 h-4 text-text-secondary pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Categories Grid -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Results Header -->
+            <div class="flex items-center justify-between mb-8">
+                <div>
+                    <h2 class="font-inter font-bold text-2xl text-primary mb-2">Browse by Category</h2>
+                    <p class="text-text-secondary">Showing 6 categories with 500+ sustainable products</p>
+                </div>
+                
+                <!-- Active Filters -->
+                <div class="flex items-center space-x-2">
+                    <span class="text-sm text-text-secondary">Active filters:</span>
+                    <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm flex items-center space-x-1">
+                        <span>All Materials</span>
+                        <button class="hover:text-primary-600">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Categories Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Living Room Category -->
+                <div class="group card hover:scale-105 transition-all duration-300">
+                    <div class="aspect-[4/3] rounded-lg overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Sustainable living room furniture collection" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-medium">
+                            125 Products
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-full text-xs font-medium text-primary">
+                            Avg. Score: 92
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-inter font-bold text-xl text-primary mb-2">Living Room</h3>
+                            <p class="text-text-secondary mb-4">
+                                Sustainable sofas, coffee tables, and decor that create inviting spaces for connection. Features reclaimed wood, organic fabrics, and low-VOC finishes.
+                            </p>
+                        </div>
+
+                        <!-- Material Highlights -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Reclaimed Wood</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Organic Cotton</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Natural Latex</span>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div class="flex items-center justify-between text-sm text-text-secondary mb-4">
+                            <span>Price Range:</span>
+                            <span class="font-medium">$89 - $2,499</span>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <a href="product_detail.html" class="block w-full btn-primary text-center group-hover:bg-primary-600 transition-all duration-300">
+                            Explore Living Room
+                            <svg class="inline w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bedroom Category -->
+                <div class="group card hover:scale-105 transition-all duration-300">
+                    <div class="aspect-[4/3] rounded-lg overflow-hidden mb-6 relative">
+                        <img src="https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Sustainable bedroom furniture and bedding" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/11/30/08/46/bedroom-1872196_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-medium">
+                            89 Products
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-full text-xs font-medium text-primary">
+                            Avg. Score: 95
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-inter font-bold text-xl text-primary mb-2">Bedroom</h3>
+                            <p class="text-text-secondary mb-4">
+                                Organic bedding, reclaimed wood furniture, and natural sleep essentials. GOTS certified textiles and non-toxic finishes for healthy rest.
+                            </p>
+                        </div>
+
+                        <!-- Material Highlights -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">GOTS Organic Cotton</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Bamboo Fiber</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Natural Wool</span>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div class="flex items-center justify-between text-sm text-text-secondary mb-4">
+                            <span>Price Range:</span>
+                            <span class="font-medium">$45 - $1,899</span>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <a href="product_detail.html" class="block w-full btn-primary text-center group-hover:bg-primary-600 transition-all duration-300">
+                            Explore Bedroom
+                            <svg class="inline w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kitchen & Dining Category -->
+                <div class="group card hover:scale-105 transition-all duration-300">
+                    <div class="aspect-[4/3] rounded-lg overflow-hidden mb-6 relative">
+                        <img src="https://images.pixabay.com/photo/2017/03/28/12/11/chairs-2181947_1280.jpg" alt="Sustainable kitchen and dining products" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-medium">
+                            156 Products
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-full text-xs font-medium text-primary">
+                            Avg. Score: 88
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-inter font-bold text-xl text-primary mb-2">Kitchen & Dining</h3>
+                            <p class="text-text-secondary mb-4">
+                                Eco-friendly cookware, bamboo utensils, and sustainable dining sets. Food-safe materials and plastic-free alternatives for conscious cooking.
+                            </p>
+                        </div>
+
+                        <!-- Material Highlights -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Bamboo</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Stainless Steel</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Glass</span>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div class="flex items-center justify-between text-sm text-text-secondary mb-4">
+                            <span>Price Range:</span>
+                            <span class="font-medium">$12 - $899</span>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <a href="product_detail.html" class="block w-full btn-primary text-center group-hover:bg-primary-600 transition-all duration-300">
+                            Explore Kitchen & Dining
+                            <svg class="inline w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bathroom Category -->
+                <div class="group card hover:scale-105 transition-all duration-300">
+                    <div class="aspect-[4/3] rounded-lg overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Sustainable bathroom accessories and fixtures" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1454804/pexels-photo-1454804.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-medium">
+                            67 Products
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-full text-xs font-medium text-primary">
+                            Avg. Score: 91
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-inter font-bold text-xl text-primary mb-2">Bathroom</h3>
+                            <p class="text-text-secondary mb-4">
+                                Organic towels, bamboo accessories, and water-efficient fixtures. Natural materials and plastic-free alternatives for a spa-like experience.
+                            </p>
+                        </div>
+
+                        <!-- Material Highlights -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Organic Cotton</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Bamboo</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Natural Stone</span>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div class="flex items-center justify-between text-sm text-text-secondary mb-4">
+                            <span>Price Range:</span>
+                            <span class="font-medium">$18 - $599</span>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <a href="product_detail.html" class="block w-full btn-primary text-center group-hover:bg-primary-600 transition-all duration-300">
+                            Explore Bathroom
+                            <svg class="inline w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Office Category -->
+                <div class="group card hover:scale-105 transition-all duration-300">
+                    <div class="aspect-[4/3] rounded-lg overflow-hidden mb-6 relative">
+                        <img src="https://images.pexels.com/photos/1957477/pexels-photo-1957477.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Sustainable office furniture and accessories" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/11/29/20/22/computer-1869236_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-medium">
+                            43 Products
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-full text-xs font-medium text-primary">
+                            Avg. Score: 89
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-inter font-bold text-xl text-primary mb-2">Office</h3>
+                            <p class="text-text-secondary mb-4">
+                                Ergonomic chairs, standing desks, and organizational solutions. Sustainable materials and designs that boost productivity and well-being.
+                            </p>
+                        </div>
+
+                        <!-- Material Highlights -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Reclaimed Wood</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Recycled Steel</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Cork</span>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div class="flex items-center justify-between text-sm text-text-secondary mb-4">
+                            <span>Price Range:</span>
+                            <span class="font-medium">$35 - $1,299</span>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <a href="product_detail.html" class="block w-full btn-primary text-center group-hover:bg-primary-600 transition-all duration-300">
+                            Explore Office
+                            <svg class="inline w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Outdoor Category -->
+                <div class="group card hover:scale-105 transition-all duration-300">
+                    <div class="aspect-[4/3] rounded-lg overflow-hidden mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Sustainable outdoor furniture and garden accessories" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/11/18/17/20/living-room-1835923_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-medium">
+                            72 Products
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-full text-xs font-medium text-primary">
+                            Avg. Score: 93
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-inter font-bold text-xl text-primary mb-2">Outdoor</h3>
+                            <p class="text-text-secondary mb-4">
+                                Weather-resistant furniture, garden planters, and outdoor lighting. Durable materials designed to withstand elements while minimizing environmental impact.
+                            </p>
+                        </div>
+
+                        <!-- Material Highlights -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Teak</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Recycled Plastic</span>
+                            <span class="bg-secondary-100 text-secondary-700 px-2 py-1 rounded text-xs">Aluminum</span>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div class="flex items-center justify-between text-sm text-text-secondary mb-4">
+                            <span>Price Range:</span>
+                            <span class="font-medium">$29 - $1,799</span>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <a href="product_detail.html" class="block w-full btn-primary text-center group-hover:bg-primary-600 transition-all duration-300">
+                            Explore Outdoor
+                            <svg class="inline w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Education Section -->
+    <section class="py-16 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h2 class="font-inter font-bold text-3xl lg:text-4xl">
+                        Understanding Sustainable Materials
+                    </h2>
+                    <p class="text-lg text-primary-100">
+                        Learn about the eco-friendly materials we use and how they contribute to a healthier planet. Our comprehensive guides help you make informed decisions.
+                    </p>
+                    
+                    <!-- Material Guide Links -->
+                    <div class="space-y-3">
+                        <a href="javascript:void(0)" class="flex items-center space-x-3 text-primary-100 hover:text-accent transition-natural">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                            <span>Reclaimed Wood: From Waste to Wonder</span>
+                        </a>
+                        <a href="javascript:void(0)" class="flex items-center space-x-3 text-primary-100 hover:text-accent transition-natural">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                            <span>Bamboo: The Fast-Growing Alternative</span>
+                        </a>
+                        <a href="javascript:void(0)" class="flex items-center space-x-3 text-primary-100 hover:text-accent transition-natural">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                            <span>Organic Cotton: Chemical-Free Comfort</span>
+                        </a>
+                        <a href="javascript:void(0)" class="flex items-center space-x-3 text-primary-100 hover:text-accent transition-natural">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                            <span>Cork: Renewable and Resilient</span>
+                        </a>
+                    </div>
+
+                    <button class="bg-accent text-primary font-inter font-semibold px-6 py-3 rounded-lg hover:bg-accent-600 transition-natural">
+                        Download Material Guide
+                    </button>
+                </div>
+
+                <div class="relative">
+                    <div class="aspect-square rounded-2xl overflow-hidden">
+                        <img src="https://images.pexels.com/photos/1108572/pexels-photo-1108572.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Sustainable materials showcase" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg'; this.onerror=null;" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Calculator Tool -->
+    <section class="py-16 bg-secondary-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-inter font-bold text-3xl lg:text-4xl text-primary mb-4">
+                Calculate Your Impact
+            </h2>
+            <p class="text-lg text-text-secondary mb-8 max-w-2xl mx-auto">
+                Use our interactive calculator to see how choosing sustainable home goods reduces your environmental footprint and contributes to a healthier planet.
+            </p>
+            
+            <!-- Calculator Preview -->
+            <div class="bg-surface rounded-2xl p-8 shadow-natural mb-8">
+                <div class="grid md:grid-cols-3 gap-6 mb-6">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-8 h-8 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-inter font-semibold text-lg text-primary mb-2">CO₂ Reduction</h3>
+                        <p class="text-text-secondary text-sm">Calculate carbon savings from sustainable choices</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-8 h-8 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-inter font-semibold text-lg text-primary mb-2">Water Savings</h3>
+                        <p class="text-text-secondary text-sm">Track water conservation through material choices</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-8 h-8 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-inter font-semibold text-lg text-primary mb-2">Health Benefits</h3>
+                        <p class="text-text-secondary text-sm">Measure indoor air quality improvements</p>
+                    </div>
+                </div>
+                
+                <button class="btn-primary">
+                    Start Impact Calculator
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="py-16 bg-background">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-inter font-bold text-3xl lg:text-4xl text-primary mb-4">
+                Stay Updated on Sustainable Living
+            </h2>
+            <p class="text-lg text-text-secondary mb-8 max-w-2xl mx-auto">
+                Get weekly updates on new sustainable products, material guides, and exclusive access to eco-friendly collections.
+            </p>
+            
+            <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                <input type="email" placeholder="Enter your email address" class="flex-1 px-4 py-3 rounded-lg border border-secondary-200 focus:outline-none focus:ring-2 focus:ring-primary-300 focus:border-transparent" />
+                <button type="submit" class="btn-primary whitespace-nowrap">
+                    Subscribe
+                </button>
+            </form>
+            
+            <p class="text-sm text-text-secondary mt-4">
+                No spam, unsubscribe anytime. Read our <a href="javascript:void(0)" class="text-accent hover:underline">Privacy Policy</a>.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-8 h-8 text-accent" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2L4 8v16c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2V8L16 2zm0 3.2L24 9v13H8V9l8-3.8z"/>
+                            <circle cx="16" cy="16" r="3" fill="currentColor"/>
+                        </svg>
+                        <span class="font-inter font-bold text-xl">QuantroCart</span>
+                    </div>
+                    <p class="text-primary-200 max-w-sm">
+                        Curating beautiful, sustainable home goods that make conscious living effortless and inspiring.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-accent transition-natural">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-accent transition-natural">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.097.118.112.221.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-accent transition-natural">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Shop -->
+                <div class="space-y-4">
+                    <h3 class="font-inter font-semibold text-lg">Shop</h3>
+                    <ul class="space-y-2 text-primary-200">
+                        <li><a href="product_categories.html" class="hover:text-accent transition-natural">Living Room</a></li>
+                        <li><a href="product_categories.html" class="hover:text-accent transition-natural">Bedroom</a></li>
+                        <li><a href="product_categories.html" class="hover:text-accent transition-natural">Kitchen & Dining</a></li>
+                        <li><a href="product_categories.html" class="hover:text-accent transition-natural">Bathroom</a></li>
+                        <li><a href="product_categories.html" class="hover:text-accent transition-natural">Office</a></li>
+                        <li><a href="product_categories.html" class="hover:text-accent transition-natural">Outdoor</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div class="space-y-4">
+                    <h3 class="font-inter font-semibold text-lg">Company</h3>
+                    <ul class="space-y-2 text-primary-200">
+                        <li><a href="about.html" class="hover:text-accent transition-natural">About Us</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Sustainability</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Our Partners</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Careers</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Press</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="space-y-4">
+                    <h3 class="font-inter font-semibold text-lg">Support</h3>
+                    <ul class="space-y-2 text-primary-200">
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Shipping & Returns</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Size Guide</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Care Instructions</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent transition-natural">Track Order</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-primary-600 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                 <p class="text-primary-200 text-sm">
+                    © 2025 QuantroCart. All Rights Reserved.
+                </p>
+                 <p class="text-primary-200 text-sm">
+                   © Degined By. Amit Pandey.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-primary-200 hover:text-accent text-sm transition-natural">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-primary-200 hover:text-accent text-sm transition-natural">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-primary-200 hover:text-accent text-sm transition-natural">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('active');
+        });
+
+        // Optional: Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('active');
+            });
+        });
+    });
+</script>
+</body>
+</html>
